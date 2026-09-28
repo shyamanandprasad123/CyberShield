@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Cyber Security Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🛡️ CyberShield</div>
+        <p>Cyber Security Awareness Platform</p>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Check Before You Click</h1>
+            <p>
+                Analyze suspicious messages, links and scam content
+                for common cybersecurity warning signs.
+            </p>
+        </section>
+
+        <section class="scanner">
+
+            <h2>🔍 Security Scanner</h2>
+
+            <label for="inputText">
+                Paste suspicious text, message, email or URL:
+            </label>
+
+            <textarea
+                id="inputText"
+                placeholder="Example: Your bank account will be blocked today. Verify your account immediately by clicking this link..."
+            ></textarea>
+
+            <div class="buttons">
+                <button onclick="analyzeText()">Analyze Risk</button>
+                <button class="sample" onclick="loadSample()">Try Sample</button>
+                <button class="clear" onclick="clearAll()">Clear</button>
+            </div>
+
+        </section>
+
+        <section id="result" class="result hidden">
+
+            <h2>Security Analysis</h2>
+
+            <div class="score-container">
+                <div id="scoreCircle" class="score-circle">
+                    <span id="score">0</span>
+                    <small>/100</small>
+                </div>
+
+                <div>
+                    <h3 id="riskLevel">Risk Level</h3>
+                    <p id="riskDescription"></p>
+                </div>
+            </div>
+
+            <div class="issues">
+                <h3>⚠️ Detected Warning Signs</h3>
+                <ul id="issueList"></ul>
+            </div>
+
+            <div class="recommendation">
+                <h3>🛡️ Safety Recommendation</h3>
+                <p id="recommendationText"></p>
+            </div>
+
+        </section>
+
+        <section class="education">
+
+            <h2>Learn About Common Scams</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">🎣</div>
+                    <h3>Phishing</h3>
+                    <p>
+                        Fake messages or websites designed to steal
+                        passwords, OTPs, banking information or personal data.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">👮</div>
+                    <h3>Digital Arrest</h3>
+                    <p>
+                        Scammers impersonate police or government officials
+                        and threaten victims with arrest or legal action.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">📱</div>
+                    <h3>Malicious Applications</h3>
+                    <p>
+                        Fake applications or APK files may attempt to steal
+                        information or obtain dangerous device permissions.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CyberShield © 2026 | Cyber Security Awareness Project</p>
+        <p class="disclaimer">
+            This tool provides awareness guidance only. It does not guarantee
+            that a message or URL is safe or malicious.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
